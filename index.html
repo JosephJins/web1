@@ -1,19 +1,29 @@
 <!doctype html>
-<html>
+<html lang="ko">
 <head>
-<title>WEB1 - Welcome</title>
-<meta charset="utf-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>마이 대시보드</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <h1><a href="index.html">WEB</a></h1>
-  <ol>
-    <li><a href="1.html">HTML</a></li>
-    <li><a href="2.html">CSS</a></li>
-    <li><a href="3.html">JavaScript</a></li>
-  </ol>
-  <h2>WEB</h2>
-  <p>
-    The World Wide Web (abbreviated WWW or the Web) is an information space where documents and other web resources are identified by Uniform Resource Locators (URLs), interlinked by hypertext links, and can be accessed via the Internet.[1] English scientist Tim Berners-Lee invented the World Wide Web in 1989. He wrote the first web browser computer program in 1990 while employed at CERN in Switzerland.[2][3] The Web browser was released outside of CERN in 1991, first to other research institutions starting in January 1991 and to the general public on the Internet in August 1991.
-  </p>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">📊 마이 대시보드</div>
+      <nav>
+        <a class="nav-link" href="#/home">홈</a>
+        <a class="nav-link" href="#/budget">가계부</a>
+      </nav>
+      <div class="sidebar-footer muted">데이터는 이 브라우저에만 저장됩니다</div>
+    </aside>
+    <main id="view" class="content"></main>
+  </div>
+
+  <script src="assets/js/util.js"></script>
+  <script src="assets/js/categories.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/budget.js"></script>
+  <script src="assets/js/home.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
